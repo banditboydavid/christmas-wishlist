@@ -1,23 +1,27 @@
 # David’s Christmas Wishlist
 
-A small static website generated from the shareable gift wishlist Markdown, with no runtime dependencies or backend. The personal general wishlist is not included in this project.
+A lightweight static website generated from the shareable wishlist Markdown. It has no backend, database, or runtime dependencies. The personal general wishlist is not included.
 
-## Update the wishlists
+## Update the wishlist
 
-Edit `data/wishlist.md`. Keep categories as `##` headings and items as `-` list entries. Markdown links are rendered as retailer links. Add `**Priority:**` or ⭐ to an item to show a priority badge. Prices and images can be included in the Markdown item text when available.
+Edit data/wishlist.md. Keep categories as ## headings and each item as a - list entry. Add retailer links and descriptions directly in Markdown.
 
-After editing, run:
+### Add item images
 
-```sh
-python3 scripts/build.py
-```
+Put each image file in the repository’s images/ folder, then reference it in the item’s Markdown line with descriptive alt text:
 
-Then refresh the page. The generator uses only Python’s standard library; the website itself is plain HTML, CSS and JavaScript.
+~~~md
+- Winter motorcycle gloves ![Black winter motorcycle gloves](images/winter-gloves.jpg) — [RIDEIRON MG7501H](https://example.com/gloves)
+~~~
 
-## Preview locally
+Images are optional. Items without an image remain text-only. Keeping image files in the repository avoids relying on retailer image links that may change or block embedding.
 
-Run `python3 -m http.server 8000` from the project root and open <http://localhost:8000>.
+When changes are pushed to main, GitHub Actions rebuilds the wishlist data and publishes the updated site automatically. A local server is only needed if you want to preview changes on your own computer.
+
+## Preview locally (optional)
+
+From the project folder, run python3 -m http.server 8000 and open <http://localhost:8000>.
 
 ## GitHub Pages
 
-Push this folder to a GitHub repository’s `main` branch. In repository settings, set Pages source to **GitHub Actions**. The included workflow publishes the static files at no charge. Rebuild `wishlist-data.js` after Markdown edits before pushing.
+The included workflow publishes the static site on GitHub Pages at no charge. The website is public and served over HTTPS.
