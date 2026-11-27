@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102a24">
+  <meta name="description" content="David’s Christmas wishlist: thoughtful gift ideas, with no pressure to spend beyond what’s comfortable.">
+  <title>David’s Christmas Wishlist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="snow" aria-hidden="true">✳　·　✦　　✧　·　✳</div>
+    <div class="hero-inner">
+      <div class="eyebrow"><span></span> THE HOLIDAY EDITION <span></span></div>
+      <h1>David’s Christmas<br><i>Wishlist</i></h1>
+      <p class="hero-copy">A few things that would make me smile. Choose whatever feels right—there’s no expectation to spend beyond what’s comfortable.</p>
+      <a class="jump" href="#list">Explore the list <b>↓</b></a>
+    </div>
+    <div class="ornament ornament-left" aria-hidden="true">✦</div><div class="ornament ornament-right" aria-hidden="true">✳</div>
+  </header>
+  <main id="list" class="page">
+    <div class="list-top">
+      <div><div class="section-kicker">A LITTLE INSPIRATION</div><h2 id="list-title">Gift wishlist</h2></div>
+    </div>
+    <p id="list-intro" class="intro"></p>
+    <section class="toolbar" aria-label="Filter wishlist">
+      <div id="categories" class="category-pills" aria-label="Filter by category"></div>
+    </section>
+    <div id="wishlist-content"></div>
+    <p id="empty-state" class="empty" hidden>No ideas match these filters. Try another category or priority setting.</p>
+    <footer><span class="footer-star">✳</span><p>Made with care, shared with love.</p><small>Prices and availability may change. Links open at the retailer.</small></footer>
+  </main>
+  <script src="wishlist-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
