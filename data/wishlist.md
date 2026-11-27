@@ -10,7 +10,7 @@ Specific items and gift cards I’d be happy to receive. There’s no particular
 
 ## Clothing
 
-- Everyday pants that fit properly: tan/khaki, blue denim, and black. (Size 30/32)
+- Everyday pants: tan/khaki, blue denim, and black. (Size 30/32)
 - Dress-casual long-sleeve shirts (size M)
 - [Lems dress shoes](https://www.lemsshoes.com/collections/all-mens-products/products/mens-nine2five?variant=40638748524602&country=US) or [Lems Chelsea boots](https://www.lemsshoes.com/products/mens-chelsea-boot-waterproof?country=US)
 
