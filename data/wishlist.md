@@ -5,7 +5,7 @@ Specific items and gift cards I’d be happy to receive. There’s no particular
 ## Motorcycle gear
 
 - [Cycle Gear gift card](https://www.cyclegear.com/gear/cycle-gear-egift-card)
-- Winter motorcycle gloves — [RIDEIRON MG7501H](https://rideiron.com/collections/ce-certified-products/products/winter-waterproof-rechargeable-smart-heated-motorcycle-gloves-mg7501h) is one option.
+- Winter motorcycle gloves — [RIDEIRON MG7501H](https://rideiron.com/collections/ce-certified-products/products/winter-waterproof-rechargeable-smart-heated-motorcycle-gloves-mg7501h)
 - [Buff CoolNet UV Half Neck Gaiter (Amazon search)](https://www.amazon.com/dp/B07X1MTTT9/?coliid=IAT2GOLLGYBF2&colid=PZQL6B3VBWS0&psc=0&ref_=cm_sw_r_cp_ud_lstpd_PDQ50RTRNA5KB3J32H5Y_4)
 
 ## Clothing
@@ -41,7 +41,7 @@ Specific items and gift cards I’d be happy to receive. There’s no particular
 
 - Bourbon: [Four Roses](https://www.fourrosesbourbon.com/bourbon), [1792 Bottled in Bond](https://www.totalwine.com/theme/1792-bourbon), or another favorite
 - Tennessee whiskey: [Gentleman Jack](https://pressroom.jackdaniels.com/products/)
-- Tequila añejo: [Don Julio Añejo](https://www.donjulio.com/our-tequilas/don-julio-anejo-tequila) or another añejo. Other options near the same price range: [Pantalones Añejo (about $50)](https://www.totalwine.com/spirits/tequila/anejo/pantalones-anejo-tequila/p/2126234585), [Herradura Añejo (about $46)](https://www.totalwine.com/spirits/tequila/anejo/herradura-anejo-tequila/p/12771750), and [1800 Añejo (about $40)](https://www.totalwine.com/spirits/deals/tequila/anejo/1800-anejo-tequila/p/19049750).
+- Tequila añejo: [Don Julio Añejo](https://www.donjulio.com/our-tequilas/don-julio-anejo-tequila), or [Pantalones Añejo](https://www.totalwine.com/spirits/tequila/anejo/pantalones-anejo-tequila/p/2126234585), or [Herradura Añejo](https://www.totalwine.com/spirits/tequila/anejo/herradura-anejo-tequila/p/12771750), or [1800 Añejo](https://www.totalwine.com/spirits/deals/tequila/anejo/1800-anejo-tequila/p/19049750)
 
 ## Other
 
