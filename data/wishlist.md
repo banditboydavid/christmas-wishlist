@@ -5,8 +5,8 @@ Specific items and gift cards I’d be happy to receive. There’s no particular
 - Winter motorcycle gloves — [RIDEIRON MG7501H](https://rideiron.com/collections/ce-certified-products/products/winter-waterproof-rechargeable-smart-heated-motorcycle-gloves-mg7501h)
 - [Buff CoolNet UV Half Neck Gaiter (Amazon search)](https://www.amazon.com/dp/B07X1MTTT9/?coliid=IAT2GOLLGYBF2&colid=PZQL6B3VBWS0&psc=0&ref_=cm_sw_r_cp_ud_lstpd_PDQ50RTRNA5KB3J32H5Y_4)
 ## Clothing
-- Everyday pants: tan/khaki, blue denim, and black. (Size 30/32) ![Example of men’s khaki everyday pants](images/everyday-pants.jpg) — Photo by [István Szitás on Unsplash](https://unsplash.com/photos/a-man-in-a-white-shirt-and-khaki-pants-DjniaF8q-HI).
-- Dress-casual long-sleeve shirts (size M) ![White button-up long-sleeve shirt](images/dress-casual-shirt.jpg) — Photo by [Nimble Made on Unsplash](https://unsplash.com/photos/man-in-white-button-up-shirt-GDebkNryTd4).
+- Everyday pants: tan/khaki, blue denim, and black. (Size 30/32) ![Khaki everyday pants](images/everyday-pants.jpg)
+- Dress-casual long-sleeve shirts (size M) ![Black casual button-down shirt](images/dress-casual-shirt.jpg)
 - [Lems dress shoes](https://www.lemsshoes.com/collections/all-mens-products/products/mens-nine2five?variant=40638748524602&country=US) or [Lems Chelsea boots](https://www.lemsshoes.com/products/mens-chelsea-boot-waterproof?country=US)
 ## Cycling
 - [Performance Bike gift card](https://www.performancebike.com/gift-cards/i844?srsltid=AY6E962sqnDgX-zBeFWD-p-lWzwrcMfD4g8cuKz3AU0cBmkHsZiO2KDT)
