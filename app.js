@@ -9,7 +9,7 @@
     cats.innerHTML = '';
     ['All', ...list.sections.map(section => section.name)].forEach(name => {
       const button = document.createElement('button');
-      button.className = `pill${name === activeCategory ? ' active' : ''}`;
+      button.className = 'pill' + (name === activeCategory ? ' active' : '');
       button.textContent = name;
       button.type = 'button';
       button.addEventListener('click', () => { activeCategory = name; updatePills(); filter(); });
@@ -35,8 +35,26 @@
       section.items.forEach(item => {
         const card = document.createElement('article');
         card.className = 'item';
-        card.innerHTML = `${item.priority ? '<span class="badge">Priority</span>' : ''}<div class="item-copy">${item.html}</div>`;
-        items.append(card); count++;
+        if (item.image) {
+          const image = document.createElement('img');
+          image.className = 'item-image';
+          image.src = item.image.src;
+          image.alt = item.image.alt;
+          image.loading = 'lazy';
+          card.append(image);
+        }
+        if (item.priority) {
+          const badge = document.createElement('span');
+          badge.className = 'badge';
+          badge.textContent = 'Priority';
+          card.append(badge);
+        }
+        const copy = document.createElement('div');
+        copy.className = 'item-copy';
+        copy.innerHTML = item.html;
+        card.append(copy);
+        items.append(card);
+        count++;
       });
       if (items.children.length) { sectionEl.append(heading, items); root.append(sectionEl); }
     });
