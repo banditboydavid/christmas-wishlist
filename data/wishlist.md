@@ -12,6 +12,8 @@ Specific items and gift cards I’d be happy to receive. There’s no particular
 - [Performance Bike gift card](https://www.performancebike.com/gift-cards/i844?srsltid=AY6E962sqnDgX-zBeFWD-p-lWzwrcMfD4g8cuKz3AU0cBmkHsZiO2KDT)
 - [RAD Cycle Adjustable Bike Desk](https://www.amazon.com/dp/B07BQZY9RL/?coliid=I2A8O2ELQMW4BX&colid=PZQL6B3VBWS0&psc=1&ref_=cm_sw_r_cp_ud_lstpd_PDQ50RTRNA5KB3J32H5Y_3)
 - [SRAM Force 11-speed chain](https://www.performancebike.com/sram-pc1130-chain-silver-11-speed-120-links-00.2518.006.010/p560970)
+## Music
+- [Guitar Center gift card](https://guitarcenter.cashstar.com/store-v2?locale=en-us)
 ## Books
 - [*The Art of Attack: Attacker Mindset for Security Professionals* — Maxie Reynolds (Kindle)](https://www.amazon.com/dp/B0992XZR3M/?coliid=I2PN4IPPYA4NCL&colid=PZQL6B3VBWS0&psc=0&ref_=cm_sw_r_cp_ud_lstpd_PDQ50RTRNA5KB3J32H5Y_5)
 - [*The Yearling* — Marjorie Kinnan Rawlings](https://www.amazon.com/dp/B09QXJTD5Q/?coliid=I3WFU2RVUE2OO&colid=PZQL6B3VBWS0&psc=0&ref_=cm_sw_r_cp_ud_lstpd_PDQ50RTRNA5KB3J32H5Y_6)
